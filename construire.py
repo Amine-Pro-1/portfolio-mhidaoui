@@ -131,7 +131,8 @@ pages["stages"] = ("Stages", "".join([
     H("Recherche de stage", 3),
     T([("ATX Computer", "Puget-sur-Argens", "LinkedIn, Indeed", "26/05/2025", NON),
        ("Geco Informatique", "Fréjus", "LinkedIn, réseau", "22/05/2025", NON),
-       ("Mairies du secteur", "Fréjus<br>Saint-Raphaël<br>Puget-sur-Argens<br>Draguignan", "E-mail, téléphone", "Mai 2025", NON),
+       ("Mairie de Fréjus", "Fréjus", "E-mail, téléphone", "Mai 2025", NON),
+       ("Mairie de Saint-Raphaël", "Saint-Raphaël", "E-mail, téléphone", "Mai 2025", NON),
        ("Nanotech Informatique", "Fréjus", "E-mail, téléphone", "Mai 2025", NON),
        ("<strong>Planisphère Info</strong>", "Fréjus", "E-mail, téléphone", "20/02/2026", OK)], COL, "dem"),
     H("Stage de deuxième année"),
@@ -142,6 +143,7 @@ pages["stages"] = ("Stages", "".join([
        ("IsisCom", "La Crau", "Informatique et télécoms", NON),
        ("Amadeus", "Sophia Antipolis", "Logiciels pour le voyage", NON),
        ("SAP Labs France", "Mougins", "Édition de logiciels", NON),
+       ("Mairie de Draguignan", "Draguignan", "Collectivité territoriale", NON),
        ("<strong>Planisphère Info</strong>", "Fréjus", "Développement web et connecteurs", OK)], ["Entreprise", "Localisation", "Activité", "Réponse"], "dem"),
 ]))
 
