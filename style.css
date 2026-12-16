@@ -84,6 +84,10 @@
 #mh .comp td:first-child{width:52%}
 #mh .comp tr:last-child td{border-bottom:0}
 #mh .certif td:last-child{width:170px;text-align:right;padding-right:0;white-space:nowrap;color:var(--soft);font-size:15px}
+#mh .dem table{table-layout:fixed}
+#mh .dem th:first-child{width:28%}
+#mh .dem th:nth-child(2){width:24%}
+#mh .dem th:last-child{width:15%}
 #mh .etat{display:inline-block;font-size:14px;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--tint);color:var(--soft)}
 #mh .etat.oui{background:var(--ok);color:var(--onok)}
 #mh .cv-apercu{display:block;max-width:760px;margin:32px 0 0!important}

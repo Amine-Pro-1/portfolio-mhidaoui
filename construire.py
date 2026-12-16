@@ -117,7 +117,7 @@ pages["projets"] = ("Projets", H("Projets", 1)
     + H("Première année") + liste(1) + H("Deuxième année") + liste(2))
 
 # --- Stages
-COL = ["Entreprise", "Localisation", "Prise de contact", "Date", "Réponse"]
+COL = ["Entreprise", "Localisation", "Prise de contact", "Réponse"]
 OK, NON = '<span class="etat oui">Accepté</span>', '<span class="etat">Refusé</span>'
 pages["stages"] = ("Stages", "".join([
     H("Stages", 1),
@@ -125,26 +125,26 @@ pages["stages"] = ("Stages", "".join([
     H("L’entreprise"),
     P("Planisphère Info développe des solutions logicielles et des connecteurs entre logiciels de gestion. Elle réalise surtout des applications web en PHP et des sites e-commerce sous PrestaShop."),
     H("Stage de première année"),
-    T([("Période", "Du 26 mai au 26 juin 2026, 5 semaines"), ("Service", "Équipe de développement")], c="fiche"),
+    T([("Période", "Du 26 mai au 26 juin 2026, 5 semaines"), ("Accord", "Obtenu le 20/02/2026"), ("Service", "Équipe de développement")], c="fiche"),
     H("Missions", 3), liste("s1"),
     P("Le code de ces missions est interne à l’entreprise : il n’est pas publié.", "note"),
     H("Recherche de stage", 3),
-    T([("ATX Computer", "Puget-sur-Argens", "LinkedIn, Indeed", "26/05/2025", NON),
-       ("Geco Informatique", "Fréjus", "LinkedIn, réseau", "22/05/2025", NON),
-       ("Mairie de Fréjus", "Fréjus", "E-mail, téléphone", "Mai 2025", NON),
-       ("Mairie de Saint-Raphaël", "Saint-Raphaël", "E-mail, téléphone", "Mai 2025", NON),
-       ("Nanotech Informatique", "Fréjus", "E-mail, téléphone", "Mai 2025", NON),
-       ("<strong>Planisphère Info</strong>", "Fréjus", "E-mail, téléphone", "20/02/2026", OK)], COL, "dem"),
+    T([("ATX Computer", "Puget-sur-Argens", "LinkedIn, téléphone", NON),
+       ("Geco Informatique", "Fréjus", "LinkedIn, téléphone", NON),
+       ("Mairie de Fréjus", "Fréjus", "E-mail, téléphone, sur place", NON),
+       ("Mairie de Saint-Raphaël", "Saint-Raphaël", "E-mail, téléphone, sur place", NON),
+       ("Nanotech Informatique", "Fréjus", "E-mail, téléphone", NON),
+       ("<strong>Planisphère Info</strong>", "Fréjus", "E-mail, téléphone, sur place", OK)], COL, "dem"),
     H("Stage de deuxième année"),
     T([("Période", "Du 4 janvier au 12 février 2027, 6 semaines"), ("Accord", "Obtenu le 10/09/2026, à la suite du premier stage"),
        ("Mission prévue", f"Poursuivre l’{A('karlia', 'application interne reliée au CRM Karlia')}")], c="fiche"),
     H("Recherche de stage", 3),
-    T([("Twineo", "Fréjus", "Développement informatique", NON),
-       ("IsisCom", "La Crau", "Informatique et télécoms", NON),
-       ("Amadeus", "Sophia Antipolis", "Logiciels pour le voyage", NON),
-       ("SAP Labs France", "Mougins", "Édition de logiciels", NON),
-       ("Mairie de Draguignan", "Draguignan", "Collectivité territoriale", NON),
-       ("<strong>Planisphère Info</strong>", "Fréjus", "Développement web et connecteurs", OK)], ["Entreprise", "Localisation", "Activité", "Réponse"], "dem"),
+    T([("Twineo", "Fréjus", "LinkedIn, e-mail, téléphone", NON),
+       ("IsisCom", "La Crau", "LinkedIn, e-mail, téléphone", NON),
+       ("Amadeus", "Sophia Antipolis", "LinkedIn, e-mail, téléphone", NON),
+       ("SAP Labs France", "Mougins", "LinkedIn, e-mail, téléphone", NON),
+       ("Mairie de Draguignan", "Draguignan", "E-mail, téléphone, sur place", NON),
+       ("<strong>Planisphère Info</strong>", "Fréjus", "E-mail, téléphone, sur place", OK)], COL, "dem"),
 ]))
 
 # --- Compétences : tableau et graphique calculés depuis les comptes rendus
