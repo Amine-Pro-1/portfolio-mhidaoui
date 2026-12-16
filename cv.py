@@ -9,7 +9,7 @@ from reportlab.platypus import HRFlowable, KeepTogether, Paragraph as P, SimpleD
 for n, f in (("C", "calibri"), ("CB", "calibrib")):
     pdfmetrics.registerFont(TTFont(n, f"C:/Windows/Fonts/{f}.ttf"))
 pdfmetrics.registerFontFamily("C", normal="C", bold="CB", italic="C", boldItalic="CB")
-A, N = HexColor("#0d5f4e"), HexColor("#16211e")
+A, N = HexColor("#b4431f"), HexColor("#211b18")
 T = S("t", fontName="C", fontSize=10.3, leading=13.1, textColor=N)
 NOM = S("n", parent=T, fontName="CB", fontSize=22, leading=26)
 TIT = S("ti", parent=T, fontSize=12.5, leading=16, textColor=A, fontName="CB")
