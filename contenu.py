@@ -243,7 +243,7 @@ cr("karlia", titre="Application interne reliée au CRM Karlia", annee="s1", date
 
 CERT = [
     ("Cisco Networking Academy", [
-        ("Introduction à la cybersécurité", ""),
+        ("Introduction à la cybersécurité", "2026/12/Certification-Cisco-Introduction-a-la-cybersecurite.pdf"),
         ("JavaScript Essentials 2", "2026/04/Certification-Cisco-JavaScript-Essentials-2.pdf"),
         ("JavaScript Essentials 1", "2026/04/Certification-Cisco-JavaScript-Essentials-1.pdf"),
         ("HTML Essentials", "2026/05/Certification-Cisco-HTML-Essentials.pdf"),
